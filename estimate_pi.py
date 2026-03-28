@@ -15,5 +15,8 @@ for _ in range(total_darts):
     if x**2 + y**2 <= 1:
         inside_circle += 1
 
+pi_estimate = 4 * (inside_circle / total_darts)
+
 print("Total darts:", total_darts)
 print("Inside circle:", inside_circle)
+print("Estimated pi:", pi_estimate)
